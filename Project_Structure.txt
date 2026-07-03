@@ -1,0 +1,133 @@
+============================================================
+               DEVSPHERE INTERNSHIP PROGRAM
+                     WEEK 1 TASK
+============================================================
+
+Project Title:
+Student Management System
+
+Programming Language:
+Python
+
+Project Type:
+Console-Based Application
+
+============================================================
+                    PROJECT STRUCTURE
+============================================================
+
+DevSphere_Week1_Task/
+│
+├── StudentManagementSystem.py
+│      Main source code of the application.
+│
+├── README.md
+│      Project documentation and instructions.
+│
+├── Project_Structure.txt
+│      Overview of the project files.
+│
+├── Report.docx
+│      Professional project report (Microsoft Word).
+│
+├── Report.pdf
+│      PDF version of the project report.
+│
+└── Screenshots/
+       ├── Home_Menu.png
+       ├── Add_Student.png
+       ├── View_Students.png
+       └── Search_Student.png
+
+============================================================
+                  APPLICATION FEATURES
+============================================================
+
+✓ Object-Oriented Programming (OOP)
+
+✓ Classes and Objects
+
+✓ Constructor (__init__)
+
+✓ Methods
+
+✓ Menu-Driven Console Application
+
+✓ Add Student
+
+✓ View Students
+
+✓ Search Student
+
+✓ User Input Handling
+
+✓ Clean and Modular Code
+
+============================================================
+                  OOP STRUCTURE
+============================================================
+
+Class:
+    Student
+
+Attributes:
+    - Student ID
+    - Student Name
+    - Student Age
+    - Course
+
+Methods:
+    - display()
+
+------------------------------------------------------------
+
+Class:
+    StudentManagementSystem
+
+Methods:
+    - add_student()
+    - view_students()
+    - search_student()
+    - menu()
+
+============================================================
+                  SOFTWARE REQUIREMENTS
+============================================================
+
+Operating System:
+    Windows / Linux / macOS
+
+Programming Language:
+    Python 3.x
+
+IDE (Optional):
+    Visual Studio Code
+    PyCharm
+    IDLE
+
+============================================================
+                     PROJECT STATUS
+============================================================
+
+Code Completed           ✔
+
+OOP Implemented          ✔
+
+Console Application      ✔
+
+Documentation            ✔
+
+Professional Structure   ✔
+
+Ready for Submission     ✔
+
+============================================================
+Prepared For
+
+DevSphere Internship Program
+
+Week 1 Assignment
+
+Student Management System
+
+============================================================

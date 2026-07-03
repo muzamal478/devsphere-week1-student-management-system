@@ -1,0 +1,62 @@
+============================================================
+            STUDENT MANAGEMENT SYSTEM (OUTPUT)
+============================================================
+
+STUDENT MANAGEMENT SYSTEM
+
+1. Add Student
+2. View Students
+3. Search Student
+4. Exit
+
+Enter your choice: 1
+
+========== Add New Student ==========
+Enter Student ID : 101
+Enter Student Name : John Smith
+Enter Student Age : 20
+Enter Course Name : Computer Science
+
+Student added successfully!
+
+
+------------------------------------------------------------
+
+Enter your choice: 2
+
+========== Student List ==========
+------------------------------------------------------------
+Student ID : 101
+Name       : John Smith
+Age        : 20
+Course     : Computer Science
+------------------------------------------------------------
+
+
+------------------------------------------------------------
+
+Enter your choice: 3
+
+========== Search Student ==========
+Enter Student ID : 101
+
+Student Found
+
+------------------------------------------------------------
+Student ID : 101
+Name       : John Smith
+Age        : 20
+Course     : Computer Science
+------------------------------------------------------------
+
+
+------------------------------------------------------------
+
+Enter your choice: 4
+
+Thank you for using Student Management System.
+Program Closed Successfully.
+
+============================================================
+                    END OF OUTPUT
+============================================================
